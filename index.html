@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#146 Pong — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><svg width="52" height="40" viewBox="0 0 52 40" aria-label="logo"><rect x="2" y="2" width="48" height="36" rx="4" fill="none" stroke="#39ff6a" stroke-width="2.5"/><rect x="8" y="12" width="4" height="16" fill="#c8f7c5"/><rect x="40" y="8" width="4" height="16" fill="#c8f7c5"/><circle cx="27" cy="17" r="3.6" fill="#39ff6a"/><line x1="26" y1="4" x2="26" y2="36" stroke="#2c6e3c" stroke-width="2" stroke-dasharray="4 4"/></svg>
+<div><h1><span>#146</span> PONG</h1></div><div class="sub">Intermediate &middot; you (left) vs the computer (right) &middot; first to 7 wins</div></header>
+<div class="score"><span id="scoreP">0</span> : <span id="scoreA">0</span><small>YOU&nbsp;&nbsp;&nbsp;CPU</small></div>
+<canvas id="cv" width="860" height="500"></canvas>
+<div id="status">Press Start, then move with W/S, arrow keys, mouse, or touch-drag.</div>
+<div class="controls">
+<button id="startBtn">Start</button><button id="pauseBtn" disabled>Pause</button><button id="resetBtn">Reset match</button>
+<label>Difficulty <select id="diff"><option value="easy">Easy</option><option value="medium" selected>Medium</option><option value="hard">Hard</option><option value="insane">Insane</option></select></label>
+<label><input type="checkbox" id="sound"> Sound</label></div>
+<p class="help">Keys: W/S or Up/Down move &middot; Space pause &middot; Mouse move / touch-drag also moves your paddle.<br>
+Best result and difficulty are saved in this browser (localStorage). <span id="best"></span></p>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>

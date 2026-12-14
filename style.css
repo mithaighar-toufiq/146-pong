@@ -1,0 +1,13 @@
+
+*{box-sizing:border-box}body{margin:0;font-family:'Courier New',monospace;background:#0a0f0a;color:#c8f7c5;text-align:center}
+header{display:flex;gap:14px;align-items:center;justify-content:center;padding:16px;flex-wrap:wrap}
+h1{margin:0;font-size:24px;letter-spacing:.14em}h1 span{color:#39ff6a}.sub{color:#7fae7c;font-size:12.5px;width:100%}
+.controls{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:6px 14px 14px;align-items:center}
+button,select{background:#0a0f0a;color:#c8f7c5;border:2px solid #39ff6a;padding:9px 16px;font:inherit;font-weight:700;cursor:pointer;border-radius:4px}
+button:hover{background:#123d1e}button:disabled{opacity:.4}
+label{font-size:13px;color:#7fae7c}
+.score{font-size:44px;font-weight:700;letter-spacing:.3em;margin:2px 0}.score small{font-size:13px;letter-spacing:.1em;color:#7fae7c;display:block}
+canvas{background:#050805;border:3px solid #39ff6a;border-radius:6px;max-width:96vw;height:auto;touch-action:none;box-shadow:0 0 34px rgba(57,255,106,.25)}
+#status{min-height:24px;font-size:16px;margin:12px}
+.help{color:#7fae7c;font-size:13px;line-height:1.8;padding:0 16px}
+footer{padding:20px;color:#7fae7c;font-size:13px}
